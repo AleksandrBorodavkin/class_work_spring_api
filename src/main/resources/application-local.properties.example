@@ -1,0 +1,11 @@
+# Local configuration template
+# Copy this file to application-local.properties and fill in your actual values
+
+# OpenWeather API Key
+# Get your key from: https://openweathermap.org/api
+OPENWEATHER_API_KEY=your_api_key_here
+
+# Add other local settings below
+# Example:
+# server.port=8081
+# logging.level.com.github.aleksandrborodavkin=DEBUG
